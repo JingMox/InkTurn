@@ -1,0 +1,6 @@
+{
+  "name": "墨翻",
+  "description": "Android 蓝牙 HID 电纸书无线翻页器，支持多设备预设、盲操大触控区、实体音量键、手势轻扫与自动定时翻页。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
